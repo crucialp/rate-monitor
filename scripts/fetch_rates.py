@@ -79,7 +79,7 @@ def ecos(key: str, stat: str, item: str, start: str, end: str, rows: int) -> lis
     last_err = None
     for attempt in range(4):
         try:
-            with urllib.request.urlopen(url, timeout=30) as r:
+            with urllib.request.urlopen(url, timeout=20) as r:
                 body = json.load(r)
             if "StatisticSearch" in body:
                 return body["StatisticSearch"]["row"]
@@ -157,24 +157,47 @@ def main() -> None:
         windows = [(since, today)]
 
     fetched = 0
-    for col, stat, item, name in SERIES:
-        for a, b in windows:
-            rows = ecos(key, stat, item, a.strftime("%Y%m%d"), b.strftime("%Y%m%d"),
-                        10 if sample else MAX_ROWS)
-            for r in rows:
-                v = (r.get("DATA_VALUE") or "").strip()
-                if v in ("", "-"):
-                    continue
-                table.setdefault(r["TIME"], {})[col] = f"{float(v):g}"
-                fetched += 1
-            time.sleep(CALL_GAP)
+    failed: list[str] = []
+    streak = 0  # 연속 실패 계열 수
+    for i, (col, stat, item, name) in enumerate(SERIES):
+        try:
+            got: list[tuple[str, str]] = []
+            for a, b in windows:
+                rows = ecos(key, stat, item, a.strftime("%Y%m%d"), b.strftime("%Y%m%d"),
+                            10 if sample else MAX_ROWS)
+                for r in rows:
+                    v = (r.get("DATA_VALUE") or "").strip()
+                    if v not in ("", "-"):
+                        got.append((r["TIME"], f"{float(v):g}"))
+                time.sleep(CALL_GAP)
+        except RuntimeError as e:
+            # 증분 수집에서는 한 계열이 실패해도 나머지는 받아 둔다(기존 값은 그대로 남는다).
+            # 전체 백필은 표를 비우고 시작하므로 하나라도 빠지면 그 계열이 통째로 사라져 바로 멈춘다.
+            if full:
+                raise
+            print(f"{name}: 실패 - {e}", flush=True)
+            failed.append(name)
+            streak += 1
+            if streak >= 2:  # ECOS 서버가 통째로 응답하지 않는 경우. 계속 두드려 봐야 시간만 간다.
+                failed.extend(n for _, _, _, n in SERIES[i + 1:])
+                break
+            continue
+        streak = 0
+        for d, v in got:
+            table.setdefault(d, {})[col] = v
+        fetched += len(got)
         print(f"{name}: ok", flush=True)
 
+    if len(failed) == len(SERIES):
+        raise RuntimeError("ECOS 가 응답하지 않아 전 계열 실패(기존 파일 유지)")
     last_date = write_csv(table)
-    update_meta(rates_updated=datetime.now(KST).isoformat(timespec="minutes"),
-                rates_last_date=last_date,
-                series={c: n for c, _, _, n in SERIES})
+    meta = dict(rates_last_date=last_date, series={c: n for c, _, _, n in SERIES})
+    if not failed:  # 일부만 받았으면 '갱신 시각'은 그대로 둬서 화면에 덜 받은 것을 새것처럼 보이지 않는다
+        meta["rates_updated"] = datetime.now(KST).isoformat(timespec="minutes")
+    update_meta(**meta)
     print(f"{'전체' if full else '증분'} 수집 {fetched}건, 마지막 영업일 {last_date}")
+    if failed:
+        sys.exit(f"ECOS 일부 계열 실패(받은 계열만 반영): {', '.join(failed)}")
 
 
 def report(msg: str) -> None:
