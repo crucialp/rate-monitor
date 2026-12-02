@@ -65,13 +65,13 @@ export class Dispatch extends WorkerEntrypoint {
     return out;
   }
   // ---- 원/달러 기관 전망 리서치(관리자 전용 — 관리자 확인은 부르는 쪽 /api/update 가 한다) ----
-  // fx-monitor research.yml 실행 → research/날짜 브랜치 풀 리퀘스트(승인 대기)
+  // fx-monitor research.yml 실행 → research/날짜 브랜치 초안(승인 대기)
   async research() {
     const r = await gh(this.env, "crucialp/fx-monitor/actions/workflows/research.yml/dispatches", { method: "POST", body: JSON.stringify({ ref: "main" }) });
     if (r.status !== 204) console.log("research dispatch failed", r.status, (await r.text()).slice(0, 200));
     return r.status;
   }
-  // 최근 리서치 실행 + 승인 대기 중인 초안(research/ 브랜치의 열린 풀 리퀘스트)
+  // 최근 리서치 실행 + 승인 대기 초안(research/ 브랜치 중 가장 최근 것, 요약 = 그 커밋 메시지)
   async researchStatus() {
     const out = { run: null, pr: null };
     try {
@@ -80,28 +80,31 @@ export class Dispatch extends WorkerEntrypoint {
       if (x) out.run = { status: x.status, conclusion: x.conclusion, created: x.created_at, updated: x.updated_at, url: x.html_url };
     } catch (e) {}
     try {
-      const r = await gh(this.env, "crucialp/fx-monitor/pulls?state=open&per_page=20");
-      const p = r.ok ? (await r.json()).find((x) => /^research\//.test(x.head.ref)) : null;
-      if (p) out.pr = { n: p.number, title: p.title, body: (p.body || "").slice(0, 20000), url: p.html_url, created: p.created_at, files: p.html_url + "/files" };
+      const r = await gh(this.env, "crucialp/fx-monitor/git/matching-refs/heads/research/");
+      const refs = r.ok ? await r.json() : [];
+      const ref = refs.map((x) => x.ref.replace("refs/heads/", "")).sort().pop();
+      if (ref) {
+        const c = await (await gh(this.env, `crucialp/fx-monitor/commits/${encodeURIComponent(ref)}`)).json();
+        const msg = (c.commit && c.commit.message) || "";
+        const k = msg.indexOf("\n");
+        out.pr = { n: ref, title: k < 0 ? msg : msg.slice(0, k), body: (k < 0 ? "" : msg.slice(k + 1).trim()).slice(0, 20000),
+          created: c.commit && c.commit.committer && c.commit.committer.date, files: `https://github.com/crucialp/fx-monitor/compare/main...${ref}` };
+      }
     } catch (e) {}
     return out;
   }
-  // 초안 승인(합치기) 또는 거절(닫고 브랜치 삭제). research/ 브랜치 풀 리퀘스트만.
-  async decide(n, approve) {
-    n = Number(n);
-    const r0 = await gh(this.env, `crucialp/fx-monitor/pulls/${n}`);
-    if (!r0.ok) return { ok: false, status: r0.status };
-    const p = await r0.json();
-    if (p.state !== "open" || !/^research\//.test(p.head.ref)) return { ok: false, error: "not a pending research draft" };
+  // 초안 승인(main 에 합치기) 또는 거절(브랜치 삭제). research/ 브랜치만.
+  async decide(ref, approve) {
+    ref = String(ref);
+    if (!/^research\/[\w-]+$/.test(ref)) return { ok: false, error: "not a research draft" };
+    let merged = null;
     if (approve) {
-      const r = await gh(this.env, `crucialp/fx-monitor/pulls/${n}/merge`, { method: "PUT", body: JSON.stringify({ merge_method: "squash", sha: p.head.sha, commit_title: p.title.replace("(승인 대기)", "").trim() + " — 관리자 승인" }) });
-      const j = await r.json().catch(() => ({}));
-      if (r.ok) await gh(this.env, `crucialp/fx-monitor/git/refs/heads/${p.head.ref}`, { method: "DELETE" });
-      return { ok: r.ok, status: r.status, message: j.message || "" };
+      const r = await gh(this.env, "crucialp/fx-monitor/merges", { method: "POST", body: JSON.stringify({ base: "main", head: ref, commit_message: `전망 리서치 ${ref.slice(9)} — 관리자 승인` }) });
+      if (r.status !== 201 && r.status !== 204) { const j = await r.json().catch(() => ({})); return { ok: false, status: r.status, message: r.status === 409 ? "main 과 충돌 — 다시 리서치하거나 대화형 업데이트로" : (j.message || "") }; }
+      merged = r.status;
     }
-    const r = await gh(this.env, `crucialp/fx-monitor/pulls/${n}`, { method: "PATCH", body: JSON.stringify({ state: "closed" }) });
-    if (r.ok) await gh(this.env, `crucialp/fx-monitor/git/refs/heads/${p.head.ref}`, { method: "DELETE" });
-    return { ok: r.ok, status: r.status };
+    const d = await gh(this.env, `crucialp/fx-monitor/git/refs/heads/${ref}`, { method: "DELETE" });
+    return { ok: d.status === 204, merged };
   }
   // 두 작업의 최근 실행(수동 실행만) 상태
   async status() {
