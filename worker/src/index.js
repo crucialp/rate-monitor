@@ -21,12 +21,13 @@ export default {
   },
 };
 
-// 원/달러 기관 전망 자동 리서치(2026-12-02 사용자 "1일 3회 자동"): 평일 KST 09·13·18시(매시 5분 cron 중).
+// 원/달러 기관 전망 자동 리서치: 평일 KST 18시 하루 1회(매시 5분 cron 중). 2026-12-02 처음 3회 → 같은 날 사용자 "하루 1회로 줄여"
+// (구독 사용량). 18시 = 그날 나온 국내 보고서·월말 설문까지 모은 뒤.
 // 결과는 research/ 브랜치 초안 → 관리자가 사이트에서 승인해야 반영. 진행 중이거나 승인 대기 초안이 있으면 건너뛴다.
 // 저장소에 CLAUDE_CODE_OAUTH_TOKEN 시크릿이 없으면(아직 등록 전) 실행하지 않는다(실패 메일 방지).
 function researchDue(ms) {
   const k = new Date(ms + 9 * 3600e3), d = k.getUTCDay(), h = k.getUTCHours();
-  return d >= 1 && d <= 5 && (h === 9 || h === 13 || h === 18);
+  return d >= 1 && d <= 5 && h === 18;
 }
 async function autoResearch(env) {
   const sec = await gh(env, "crucialp/fx-monitor/actions/secrets/CLAUDE_CODE_OAUTH_TOKEN");
