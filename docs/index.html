@@ -658,6 +658,7 @@ footer { max-width: 1180px; margin: 0 auto; padding: 0 20px calc(32px + env(safe
 
     <div class="table-head"><h2 data-i18n="fcUstH">미국채 10년 전망 (%)</h2><span class="note" id="fc-ust-now"></span></div>
     <div class="table-scroll fc"><table class="fc-table" id="fc-ust"></table></div>
+    <p class="caption" id="fc-ust-miss"></p>
 
     <div class="fc-more">
       <h2 data-i18n="fcSurveyH">설문·점도표</h2>
@@ -734,7 +735,7 @@ const I18N = {
     fcChartAria: "한국·미국 기준금리 실제 추이와 기관 전망 그래프. 좌우 화살표로 지점을 옮기면 값이 표시됩니다.",
     fcTipQ: "{0} 분기말 전망", fcTipMed: "중앙값", fcTipRange: "범위", fcTipN: "{0}곳", fcTipActual: "기준금리",
     fcBaseH: "한국 기준금리 경로 (분기말, %)", fcKtbH: "국고채 금리 전망 (2027년, %)", fcSurveyH: "설문·점도표",
-    fcInst: "기관", fcDate: "발표", fcTerm: "최종", fcNote: "근거·시나리오", fcSrc: "출처", fcDom: "국내", fcFor: "외국계·해외",
+    fcInst: "기관", fcDate: "발표", fcTerm: "최종", fcNote: "근거·시나리오", fcSrc: "출처", fcDom: "국내", fcFor: "외국계·해외", fcEtc: "설문·기타(범위·수준만 낸 곳 포함)",
     fcMedRow: "중앙값", fcNRow: "기관 수", fcY3: "국고 3년", fcY10: "국고 10년", fcAvg: "연평균", fcRng: "범위·적정", fcBasis: "기준", fcFair: "적정 {0}",
     fcKtbNow: "지금 국고 3년 {0}% · 10년 {1}% ({2})", fcLink: "원문",
     fcN1: "분기말 기준금리는 기관이 밝힌 인상 시점·횟수를 한 번에 0.25%p로 계산했습니다. 시점을 밝히지 않은 칸은 비웠고, 굵은 숫자는 지금보다 높은 수준입니다.",
@@ -801,7 +802,7 @@ const I18N = {
     fcChartAria: "Chart of actual Korean and US policy rates and institutional forecasts. Use the left/right arrow keys to move between points.",
     fcTipQ: "{0} quarter-end forecasts", fcTipMed: "Median", fcTipRange: "Range", fcTipN: "{0} inst.", fcTipActual: "Base rate",
     fcBaseH: "BOK base-rate path (quarter-end, %)", fcKtbH: "Korean Treasury yield forecasts (2027, %)", fcSurveyH: "Polls and the BOK dot plot",
-    fcInst: "Institution", fcDate: "Published", fcTerm: "Terminal", fcNote: "Rationale / scenario", fcSrc: "Source", fcDom: "Korean", fcFor: "Global",
+    fcInst: "Institution", fcDate: "Published", fcTerm: "Terminal", fcNote: "Rationale / scenario", fcSrc: "Source", fcDom: "Korean", fcFor: "Global", fcEtc: "Surveys & others (incl. range-only views)",
     fcMedRow: "Median", fcNRow: "Count", fcY3: "KTB 3Y", fcY10: "KTB 10Y", fcAvg: "Avg.", fcRng: "Range / fair", fcBasis: "Basis", fcFair: "fair {0}",
     fcKtbNow: "Now: KTB 3Y {0}% · 10Y {1}% ({2})", fcLink: "link",
     fcN1: "Quarter-end base rates are computed from each institution's stated hike timing and count at 25 bp per move. Cells are blank where no timing was given; bold numbers are above today's rate.",
@@ -868,7 +869,7 @@ const I18N = {
     fcChartAria: "政策金利の実績と各機関の見通しのグラフ。左右の矢印キーで地点を移動すると値が表示されます。",
     fcTipQ: "{0} 四半期末の見通し", fcTipMed: "中央値", fcTipRange: "範囲", fcTipN: "{0}機関", fcTipActual: "政策金利",
     fcBaseH: "韓国の政策金利の経路（四半期末、%）", fcKtbH: "韓国国債利回り見通し（2027年、%）", fcSurveyH: "アンケート・ドットチャート",
-    fcInst: "機関", fcDate: "発表", fcTerm: "最終", fcNote: "根拠・シナリオ", fcSrc: "出所", fcDom: "韓国", fcFor: "外資系・海外",
+    fcInst: "機関", fcDate: "発表", fcTerm: "最終", fcNote: "根拠・シナリオ", fcSrc: "出所", fcDom: "韓国", fcFor: "外資系・海外", fcEtc: "調査・その他（レンジのみ含む）",
     fcMedRow: "中央値", fcNRow: "機関数", fcY3: "国債3年", fcY10: "国債10年", fcAvg: "年平均", fcRng: "範囲・適正", fcBasis: "基準", fcFair: "適正 {0}",
     fcKtbNow: "現在：国債3年 {0}% · 10年 {1}%（{2}）", fcLink: "原文",
     fcN1: "四半期末の政策金利は、各機関が示した利上げの時期と回数を1回0.25%ptとして算出しました。時期が示されていない欄は空欄、太字は現在より高い水準です。",
@@ -935,7 +936,7 @@ const I18N = {
     fcChartAria: "基准利率实际走势与机构预测图。用左右方向键移动即可显示数值。",
     fcTipQ: "{0} 季末预测", fcTipMed: "中位数", fcTipRange: "区间", fcTipN: "{0}家", fcTipActual: "基准利率",
     fcBaseH: "韩国基准利率路径（季末，%）", fcKtbH: "韩国国债收益率预测（2027年，%）", fcSurveyH: "调查与点阵图",
-    fcInst: "机构", fcDate: "发布", fcTerm: "终端利率", fcNote: "依据与情景", fcSrc: "来源", fcDom: "韩国", fcFor: "外资与海外",
+    fcInst: "机构", fcDate: "发布", fcTerm: "终端利率", fcNote: "依据与情景", fcSrc: "来源", fcDom: "韩国", fcFor: "外资与海外", fcEtc: "调查及其他（含仅给区间者）",
     fcMedRow: "中位数", fcNRow: "机构数", fcY3: "国债3年", fcY10: "国债10年", fcAvg: "年均", fcRng: "区间·合理", fcBasis: "口径", fcFair: "合理 {0}",
     fcKtbNow: "当前：国债3年 {0}% · 10年 {1}%（{2}）", fcLink: "原文",
     fcN1: "季末基准利率按各机构给出的加息时间和次数（每次0.25个百分点）计算；未给出时间的单元格留空，粗体表示高于当前水平。",
@@ -1676,6 +1677,7 @@ setInterval(() => { if (!document.hidden && !$("page-rates").hidden) loadBrief()
 let FC = null, US = null, FC_LOADING = false;
 const BASIS_NAME = {
   "분기 평균": { en: "Quarterly avg.", ja: "四半期平均", zh: "季度平均" },
+  "분기말": { en: "Quarter-end", ja: "四半期末", zh: "季末" },
   "분기(기준 미표기)": { en: "Quarterly (basis n/a)", ja: "四半期（基準不明）", zh: "季度（口径未注明）" },
   "연간 범위": { en: "Annual range", ja: "年間レンジ", zh: "年度区间" },
   "범위": { en: "Range", ja: "レンジ", zh: "区间" },
@@ -2101,20 +2103,39 @@ function fcTables() {
   $("fc-ust-now").textContent = u2 && u10 ? t("fcUstNow", pct(u2.v), pct(u10.v), md(iso(u10.d))) : "";
   const ut = $("fc-ust");
   ut.textContent = "";
-  const UQ = ["4Q26", "2Q27", "4Q27"];
+  // 2026-12-02 환율 조회 2페이지에서 옮겨 옴: 기관별 분기 경로(5개 분기) + 외국계·국내·설문/기타 묶음 + 중앙값
+  const UQ = FC.quarters;
   const uh = ut.createTHead().insertRow();
   [t("fcInst"), t("fcDate"), t("fcBasis"), ...UQ, t("fcRngAt"), t("fcNote"), t("fcSrc")].forEach((h, i) => cell(uh, "th", h, i === 2 || i >= UQ.length + 4 ? "l" : ""));
   const ub = ut.createTBody();
-  for (const r of FC.ust || []) {
-    const tr = ub.insertRow();
-    nameCell(tr, r);
-    cell(tr, "td", md(r.date));
-    cell(tr, "td", basisName(r.basis), "l");
-    UQ.forEach(q => { const v = r.q && r.q[q]; cell(tr, "td", v == null ? "–" : pct(v), v == null ? "na" : ""); });
-    cell(tr, "td", r.lo != null ? `${pct(r.lo)}–${pct(r.hi)}${r.at ? ` (${r.at})` : ""}` : "–", r.lo != null ? "" : "na");
-    cell(tr, "td", r.note, "note");
-    srcCell(tr, r.src);
+  const UG = [["f", t("fcFor")], ["d", t("fcDom")], ["etc", t("fcEtc")]];
+  const ug = r => r.survey || !r.g ? "etc" : r.g;
+  for (const [g, label] of UG) {
+    const list = (FC.ust || []).filter(r => ug(r) === g);
+    if (!list.length) continue;
+    const gr = ub.insertRow(); gr.className = "grp";
+    const gh = cell(gr, "th", label); gh.colSpan = UQ.length + 6;
+    for (const r of list) {
+      const tr = ub.insertRow();
+      nameCell(tr, r);
+      cell(tr, "td", md(r.date));
+      cell(tr, "td", basisName(r.basis), "l");
+      UQ.forEach(q => { const v = r.q && r.q[q]; cell(tr, "td", v == null ? "–" : pct(v), v == null ? "na" : ""); });
+      cell(tr, "td", r.lo != null ? `${pct(r.lo)}–${pct(r.hi)}${r.at ? ` (${r.at})` : ""}` : "–", r.lo != null ? "" : "na");
+      cell(tr, "td", r.note, "note");
+      srcCell(tr, r.src);
+    }
   }
+  const us = ustStats();
+  const um = ub.insertRow(); um.className = "sum";
+  cell(um, "th", t("fcMedRow")); cell(um, "td", ""); cell(um, "td", "");
+  us.forEach(q => cell(um, "td", q.n && !Number.isNaN(q.med) ? pct(q.med) : "–"));
+  cell(um, "td", ""); cell(um, "td", ""); cell(um, "td", "");
+  const un = ub.insertRow();
+  cell(un, "th", t("fcNRow")); cell(un, "td", ""); cell(un, "td", "");
+  us.forEach(q => cell(un, "td", String(q.n)));
+  cell(un, "td", ""); cell(un, "td", ""); cell(un, "td", "");
+  $("fc-ust-miss").textContent = LANG === "ko" && FC.ust_note ? FC.ust_note : "";
 
   // 설문·점도표
   const ul = $("fc-survey");

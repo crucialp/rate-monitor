@@ -478,7 +478,229 @@
       ]
     }
   ],
+  "ust_note": "공개 출처에서 미국채 10년 분기 수치를 찾지 못한 곳: MUFG·미즈호·JRI·NAB·ABN AMRO·Desjardins·UniCredit·단스케·인테사(환율 보고서에 금리 표 없음), 웰스파고(11월 표 확인 못 함), Desjardins 금리 분석(10/2, 36일 밖), 골드만삭스·JP모건·모건스탠리·씨티·BofA(분기 표 비공개). 국내: 대신증권(본문만), 신한투자증권(밴드만), 삼성·미래에셋·KB·NH·한국투자증권은 네이버 리서치 공개본에서 찾지 못했다.",
   "ust": [
+    {
+      "inst": "코메르츠방크",
+      "en": "Commerzbank",
+      "g": "f",
+      "date": "2026-11-13",
+      "basis": "분기말",
+      "q": {"4Q26": 4.9, "1Q27": 5.0, "2Q27": 4.9, "3Q27": 4.8, "4Q27": 4.8},
+      "note": "2년물 4.50→4.50",
+      "src": [
+        {
+          "t": "금리 전망 표 11월 PDF",
+          "u": "https://www.commerzbank.de/konzern/research/prognosen/202611-forecast-d.pdf"
+        }
+      ]
+    },
+    {
+      "inst": "Westpac",
+      "en": "Westpac",
+      "g": "f",
+      "date": "2026-11-13",
+      "basis": "분기(기준 미표기)",
+      "q": {"4Q26": 4.95, "1Q27": 4.9, "2Q27": 4.85, "3Q27": 4.9, "4Q27": 4.95},
+      "note": "",
+      "src": [
+        {
+          "t": "Market Outlook 11월 PDF",
+          "u": "https://library.westpaciq.com.au/content/dam/public/westpaciq/secure/economics/documents/aus/2026/11/WestpacMarketOutlookNovember2026.pdf"
+        }
+      ]
+    },
+    {
+      "inst": "DBS",
+      "en": "DBS",
+      "g": "f",
+      "date": "2026-11-13",
+      "basis": "분기(기준 미표기)",
+      "q": {"1Q27": 5.2, "2Q27": 5.2, "3Q27": 5.2, "4Q27": 5.2},
+      "note": "2027년부터만(4Q26 열 없음)",
+      "src": [
+        {
+          "t": "Week Ahead 11/13 PDF",
+          "u": "https://www.dbs.com/insightsdirect/api/s3/dbs-buffer/article_attachment/20261113/10-02-49_261113_insights_week_ahead.pdf"
+        }
+      ]
+    },
+    {
+      "inst": "ING",
+      "en": "ING",
+      "g": "f",
+      "date": "2026-11-10",
+      "basis": "분기말",
+      "q": {"4Q26": 5.25, "1Q27": 5.25, "2Q27": 5.0, "3Q27": 4.75, "4Q27": 4.75},
+      "note": "2년물 4.65→4.00",
+      "src": [
+        {
+          "t": "THINK Forecasts(11/10 갱신)",
+          "u": "https://think.ing.com/forecasts/"
+        }
+      ]
+    },
+    {
+      "inst": "SEB",
+      "en": "SEB",
+      "g": "f",
+      "date": "2026-11-10",
+      "basis": "분기말",
+      "q": {"4Q26": 5.0, "2Q27": 4.9, "4Q27": 4.85},
+      "note": "반기 간격(12·6·12월)만",
+      "src": [
+        {
+          "t": "Nordic Outlook 11월 PDF",
+          "u": "https://sebgroup.com/siteassets/cision/documents/2026/20261110-nordic-outlook-growth-challenged-by-rising-interest-rates-and-high-energy-prices-en-gb-0-3811963-5459522.pdf"
+        }
+      ]
+    },
+    {
+      "inst": "UOB",
+      "en": "UOB",
+      "g": "f",
+      "date": "2026-11-06",
+      "basis": "분기(기준 미표기)",
+      "q": {"4Q26": 5.2, "1Q27": 5.3, "2Q27": 5.4, "3Q27": 5.4},
+      "note": "3Q27까지",
+      "src": [
+        {
+          "t": "FX·금리 전망 표",
+          "u": "https://www.uobgroup.com/assets/web-resources/research/pdf/FX_Int_Rate.pdf"
+        }
+      ]
+    },
+    {
+      "inst": "Scotiabank",
+      "en": "Scotiabank",
+      "g": "f",
+      "date": "2026-10-13",
+      "basis": "분기(기준 미표기)",
+      "q": {"4Q26": 5.2, "1Q27": 5.0, "2Q27": 4.85, "3Q27": 4.75, "4Q27": 4.65},
+      "note": "10/13 발표로 다른 기관보다 오래됨",
+      "src": [
+        {
+          "t": "Forecast Tables 10/13 PDF",
+          "u": "https://www.scotiabank.com/content/dam/scotiabank/sub-brands/scotiabank-economics/english/documents/forecast-tables/forecast20261013.pdf"
+        }
+      ]
+    },
+    {
+      "inst": "유진투자증권",
+      "en": "Eugene Investment & Securities",
+      "g": "d",
+      "date": "2026-11-16",
+      "basis": "분기(기준 미표기)",
+      "q": {"4Q26": 5.1, "1Q27": 5.05, "2Q27": 4.95, "3Q27": 4.8, "4Q27": 4.7},
+      "note": "2년물 4.75→4.45",
+      "src": [
+        {
+          "t": "2027년 채권시장 전망 PDF",
+          "u": "https://stock.pstatic.net/stock-research/debenture/63/20261116_debenture_282182000.pdf"
+        }
+      ]
+    },
+    {
+      "inst": "하나증권",
+      "en": "Hana Securities",
+      "g": "d",
+      "date": "2026-11-12",
+      "basis": "분기 평균",
+      "q": {"4Q26": 5.0, "1Q27": 4.9, "2Q27": 4.5, "3Q27": 4.7, "4Q27": 4.5},
+      "note": "더 늦은 해외채권 전망 사용(11/11 채권 전망 표는 5.00·4.70·4.40·4.60·4.50)",
+      "src": [
+        {
+          "t": "2027년 해외채권 전망 PDF",
+          "u": "https://stock.pstatic.net/stock-research/debenture/57/20261112_debenture_672965000.pdf"
+        },
+        {
+          "t": "11/11 채권시장 전망",
+          "u": "https://stock.pstatic.net/stock-research/debenture/57/20261111_debenture_584372000.pdf"
+        }
+      ]
+    },
+    {
+      "inst": "SK증권",
+      "en": "SK Securities",
+      "g": "d",
+      "date": "2026-11-10",
+      "basis": "분기 평균",
+      "q": {"4Q26": 4.95, "1Q27": 5.0, "2Q27": 5.0, "3Q27": 4.9, "4Q27": 4.8},
+      "note": "분기 범위도 제시(4Q27 4.55~4.95)",
+      "src": [
+        {
+          "t": "2027년 채권 연간전망 PDF",
+          "u": "https://stock.pstatic.net/stock-research/debenture/64/20261110_debenture_830335000.pdf"
+        }
+      ]
+    },
+    {
+      "inst": "교보증권",
+      "en": "Kyobo Securities",
+      "g": "d",
+      "date": "2026-10-26",
+      "basis": "분기 평균",
+      "q": {"4Q26": 5.15, "1Q27": 5.05, "2Q27": 4.95, "3Q27": 4.85, "4Q27": 4.75},
+      "note": "2년물 4.75→4.45",
+      "src": [
+        {
+          "t": "2027년 채권시장 전망 PDF",
+          "u": "https://stock.pstatic.net/stock-research/debenture/62/20261026_debenture_744008000.pdf"
+        }
+      ]
+    },
+    {
+      "inst": "한화투자증권",
+      "en": "Hanwha Investment & Securities",
+      "g": "d",
+      "date": "2026-10-26",
+      "basis": "분기(기준 미표기)",
+      "q": {"1Q27": 5.3, "2Q27": 5.25, "3Q27": 5.13, "4Q27": 5.0},
+      "note": "표의 4Q26 칸(4.50)이 본문('미국 10년 5%가 실질적 하단')과 맞지 않아 비움",
+      "src": [
+        {
+          "t": "FI 2027년 전망 PDF",
+          "u": "https://stock.pstatic.net/stock-research/debenture/16/20261026_debenture_287815000.pdf"
+        }
+      ]
+    },
+    {
+      "inst": "필라델피아 연은 전문가 설문(SPF)",
+      "en": "Philadelphia Fed SPF",
+      "survey": true,
+      "date": "2026-11-16",
+      "basis": "분기 평균",
+      "q": {"4Q26": 5.0, "1Q27": 4.95, "2Q27": 4.9, "3Q27": 4.86, "4Q27": 4.78},
+      "note": "29명 중간값. 연준이 분기마다 민간 예측기관에 묻는 공개 설문",
+      "src": [
+        {
+          "t": "SPF 2026년 4분기 PDF",
+          "u": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/survey-of-professional-forecasters/2026/spfQ426.pdf"
+        },
+        {
+          "t": "설문 요약",
+          "u": "https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/spf-q4-2026"
+        }
+      ]
+    },
+    {
+      "inst": "신한투자증권",
+      "en": "Shinhan Securities",
+      "g": "d",
+      "date": "2026-11-02",
+      "basis": "연간 범위",
+      "q": {},
+      "lo": 4.5,
+      "hi": 5.3,
+      "at": null,
+      "note": "2027년 밴드, 2·10년 금리차 20~50bp. 분기 수치는 공개본에 없음",
+      "src": [
+        {
+          "t": "2027 한미 채권시장 전망",
+          "u": "https://stock.pstatic.net/stock-research/debenture/21/20261102_debenture_932301000.pdf"
+        }
+      ]
+    },
     {
       "inst": "WSJ 설문(71명)",
       "en": "WSJ survey (71)",
