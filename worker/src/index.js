@@ -16,6 +16,7 @@ export default {
   async scheduled(event, env, ctx) {
     ctx.waitUntil(pruneVisits(env)); // 90일 지난 방문 기록 삭제
     if (researchDue(event.scheduledTime)) ctx.waitUntil(autoResearch(env));
+    if (smbsDue(event.scheduledTime)) ctx.waitUntil(dispatchFx(env));
     if (!shouldRun(event.scheduledTime)) return;
     ctx.waitUntil(dispatch(env));
   },
@@ -37,6 +38,17 @@ async function autoResearch(env) {
   if (st.run && st.run.status !== "completed") { console.log("auto research skipped: running"); return; }
   if (st.pr) { console.log("auto research skipped: draft pending", st.pr.n); return; }
   console.log("auto research dispatch", await D.research());
+}
+
+// 환율 조회(fx-monitor) 매매기준율 수집(update.yml): 평일 KST 09·10·12시(매시 5분). GitHub 자체 예약은 12/03·12/04 에
+// 한 번도 안 돌아(업데이트 버튼 삭제 뒤 드러남) 여기서 깨운다(2026-12-04). GitHub 예약은 예비로 남겨 둠.
+function smbsDue(ms) {
+  const k = new Date(ms + 9 * 3600e3), d = k.getUTCDay(), h = k.getUTCHours();
+  return d >= 1 && d <= 5 && (h === 9 || h === 10 || h === 12);
+}
+async function dispatchFx(env) {
+  const r = await gh(env, "crucialp/fx-monitor/actions/workflows/update.yml/dispatches", { method: "POST", body: JSON.stringify({ ref: "main", inputs: { full: "false" } }) });
+  console.log("fx smbs dispatch", r.status);
 }
 
 // 평일 KST 07~22시, 주말 KST 10·18시에만 수집한다.
