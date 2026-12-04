@@ -523,6 +523,8 @@ html.term .chip[aria-pressed="true"]{border-color:var(--accent)}
 html.term .chip .sub,html.term td,html.term .fresh{font-family:var(--f-mono)}
 html.term .themeseg{display:flex}
 .themeseg{display:none;gap:0}
+/* 정보 외 요소 숨김(12/04): 페이지 설명·다시 불러오기 단추 */
+html.term .page-head>.lede,html.term #reload{display:none!important}
 .themeseg button{border:1px solid var(--hd-sub,#999);background:transparent;color:var(--hd-ink,inherit);padding:2px 9px;font-size:12px}
 .themeseg button+button{border-left:0}
 .themeseg button[aria-pressed="true"]{background:var(--hd-ink);color:var(--hd-bg)}
