@@ -529,6 +529,15 @@ html.term .themeseg{display:flex}
 html.term .topbar .themeseg{background:transparent;border:0;padding:0}
 html.term .topbar .themeseg button{background:transparent;color:var(--hd-ink);border:1px solid var(--hd-sub);font-weight:500}
 html.term .topbar .themeseg button[aria-pressed="true"]{background:var(--hd-ink);color:var(--hd-bg)}
+
+.brief-h{cursor:pointer;user-select:none}
+.brief-h:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.brief-tog{margin-left:6px;align-self:center;width:24px;height:24px;border-radius:50%;border:1px solid var(--axis);display:inline-grid;place-items:center;flex:none}
+.brief-tog::before{content:"";width:7px;height:7px;border-right:2px solid var(--ink-2);border-bottom:2px solid var(--ink-2);transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+.brief-h[aria-expanded="true"] .brief-tog::before{transform:translateY(2px) rotate(-135deg)}
+.brief-h:hover .brief-tog{background:var(--wash)}
+.brief-body{display:grid;gap:6px}
+html.term .brief-tog{border-radius:50%!important}
 </style>
 <script>/* 화면 밝기 선택(fx-theme, 환율 조회와 같은 저장값) */try{var th=localStorage.getItem('fx-theme');if(th==='light'||th==='dark')document.documentElement.setAttribute('data-theme',th)}catch(e){}</script>
 </head>
@@ -576,12 +585,15 @@ html.term .topbar .themeseg button[aria-pressed="true"]{background:var(--hd-ink)
       <p class="lede" data-i18n="ledeRates">한국은행 ECOS 일별 시장금리(채권·CD는 금융투자협회 최종호가수익률)입니다. 기간을 짧게 잡으면 일별, 길게 잡으면 월평균이나 연평균으로 바꿔 보여줍니다. 미국채는 미 재무부 고시 금리(미국 날짜 기준)입니다.</p>
     </div>
     <div class="brief" id="brief" hidden aria-live="polite">
-      <div class="brief-h"><span class="brief-tag">오늘의 브리핑</span><b class="brief-t" id="briefT"></b><span class="brief-time" id="briefTime"></span></div>
+      <div class="brief-h" id="briefH" role="button" tabindex="0" aria-expanded="false" aria-controls="briefBody" title="펼치기"><span class="brief-tag">오늘의 브리핑</span><b class="brief-t" id="briefT"></b><span class="brief-time" id="briefTime"></span><span class="brief-tog" aria-hidden="true"></span></div>
+      <!-- 2026-12-04 사용자: 환율 조회처럼 첫 줄만 보이고 화살표로 펼침. 열 때마다 접힌 채로 시작 -->
+      <div class="brief-body" id="briefBody" hidden>
       <ul class="brief-l" id="briefL"></ul>
       <div class="brief-fh" id="briefFH" hidden></div>
       <ol class="brief-f" id="briefF"></ol>
       <div class="brief-links" id="briefLinks"></div>
       <p class="brief-note">정해 둔 규칙으로 만든 자동 요약입니다. 요인은 같은 시간에 움직인 지표로 추정한 것이고, (외신)은 해외 속보 제목(최근 8시간)을 분류한 것이라 틀릴 수 있습니다. 투자 권유가 아닙니다. <span id="briefSrc"></span></p>
+      </div>
     </div>
 
     <div class="toolbar">
@@ -778,6 +790,14 @@ const LOCALE = { ko: "ko-KR", en: "en-US", ja: "ja-JP", zh: "zh-CN" };
     if (t === "auto") r.removeAttribute("data-theme"); else r.setAttribute("data-theme", t);
     try { if (t === "auto") localStorage.removeItem("fx-theme"); else localStorage.setItem("fx-theme", t); } catch (x) {}
     mark(); });
+})();
+
+/* 오늘의 브리핑 접기·펼치기(머리줄 전체가 버튼, 2026-12-04) */
+(function () {
+  const h = document.getElementById("briefH"); if (!h) return;
+  const tg = () => { const o = h.getAttribute("aria-expanded") !== "true"; h.setAttribute("aria-expanded", String(o)); h.title = o ? "접기" : "펼치기"; document.getElementById("briefBody").hidden = !o; };
+  h.addEventListener("click", e => { if (e.target.closest("a")) return; tg(); });
+  h.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); tg(); } });
 })();
 const I18N = {
   ko: {
