@@ -1156,7 +1156,7 @@ function renderFresh() {
     const d = META.rates_last_date;
     parts.push(t("freshRates", +d.slice(4, 6), +d.slice(6, 8)));
   }
-  const upd = META.rates_updated || META.news_updated;
+  const upd = null && (META.rates_updated || META.news_updated);   // 12/04: '마지막 갱신' 시각도 뺌(자료 기준일만)
   if (upd) {
     const p = kstParts(Date.parse(upd));
     parts.push(t("freshUpd", `${p.month}/${p.day} ${p.hour}:${p.minute}${t("kst")}`));
@@ -1178,6 +1178,7 @@ function nextRunMs(now = Date.now()) {
   return null;
 }
 function nextRunLabel() {
+  return "";   // 12/04 사용자: 자동 갱신 안내는 필요 없음(정보 아님)
   const ms = nextRunMs();
   if (!ms) return "";
   const ymd = o => o.year + o.month + o.day;
