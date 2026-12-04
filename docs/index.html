@@ -526,6 +526,9 @@ html.term .themeseg{display:flex}
 .themeseg button{border:1px solid var(--hd-sub,#999);background:transparent;color:var(--hd-ink,inherit);padding:2px 9px;font-size:12px}
 .themeseg button+button{border-left:0}
 .themeseg button[aria-pressed="true"]{background:var(--hd-ink);color:var(--hd-bg)}
+html.term .topbar .themeseg{background:transparent;border:0;padding:0}
+html.term .topbar .themeseg button{background:transparent;color:var(--hd-ink);border:1px solid var(--hd-sub);font-weight:500}
+html.term .topbar .themeseg button[aria-pressed="true"]{background:var(--hd-ink);color:var(--hd-bg)}
 </style>
 <script>/* 화면 밝기 선택(fx-theme, 환율 조회와 같은 저장값) */try{var th=localStorage.getItem('fx-theme');if(th==='light'||th==='dark')document.documentElement.setAttribute('data-theme',th)}catch(e){}</script>
 </head>
