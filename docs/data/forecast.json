@@ -1,11 +1,29 @@
 {
-  "asof": "2026-11-11",
-  "next_mpc": "2026-11-26",
-  "base_now": 3.00,
-  "mpc_dates": ["2026-11-26", "2027-01-14", "2027-02-25", "2027-04-09", "2027-05-27", "2027-07-15", "2027-08-26", "2027-10-15", "2027-11-25"],
-  "fomc_dates": ["2026-12-09", "2027-01-27", "2027-03-17", "2027-04-28", "2027-06-09", "2027-07-28", "2027-09-15", "2027-11-17"],
+  "asof": "2026-12-07",
+  "next_mpc": "2027-01-14",
+  "base_now": 3.25,
+  "mpc_dates": [
+    "2027-01-14",
+    "2027-02-25",
+    "2027-04-09",
+    "2027-05-27",
+    "2027-07-15",
+    "2027-08-26",
+    "2027-10-15",
+    "2027-11-25"
+  ],
+  "fomc_dates": [
+    "2026-12-09",
+    "2027-01-27",
+    "2027-03-17",
+    "2027-04-28",
+    "2027-06-09",
+    "2027-07-28",
+    "2027-09-15",
+    "2027-11-17"
+  ],
   "dates_note": "금통위 = 통화정책방향 결정회의(한국은행 2026-10-29 발표, 아주경제·SBS Biz 보도). FOMC = 결정 발표일(미국 날짜, 2026-11 개정 일정 보도: 10월 26~27일은 전략 논의라 결정 없음, 마지막 회의 11/16~17). 지나면 다음 날짜를 쓴다.",
-  "last_move": "2026-10-22 동결(3.00%, 만장일치). 2026년 7월 16일·8월 27일 각 0.25%p 인상",
+  "last_move": "2026-11-26 인상(3.00→3.25%, 동결 소수의견 2명: 황건일·이수형). 2026년 7월 16일·8월 27일 각 0.25%p 인상, 10월 22일 동결",
   "quarters": [
     "4Q26",
     "1Q27",
@@ -26,14 +44,24 @@
       "en": "Kiwoom Securities",
       "g": "dom",
       "who": "안예하",
-      "date": "2026-11-04",
-      "path": [3.25, 3.5, 3.5, 3.5, 3.5],
+      "date": "2026-11-30",
+      "path": [
+        3.25,
+        3.5,
+        3.5,
+        3.5,
+        3.5
+      ],
       "term": "3.50",
-      "note": "11월과 내년 2월 0.25%p씩 올려 3.50%, 이후 연말까지 동결. 금리 하락은 최종금리 확인 뒤",
+      "note": "내년 2월 0.25%p 추가 인상과 최종금리 3.50% 전망 유지",
       "src": [
         {
-          "t": "이투데이 11/4",
-          "u": "https://www.etoday.co.kr/news/view/2644015"
+          "t": "시사포커스 11/26",
+          "u": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368093"
+        },
+        {
+          "t": "키움증권 보고서 11/30 (PDF)",
+          "u": "https://stock.pstatic.net/stock-research/debenture/39/20261130_debenture_975612000.pdf"
         }
       ]
     },
@@ -42,14 +70,20 @@
       "en": "Hanwha Investment & Securities",
       "g": "dom",
       "who": "김성수",
-      "date": "2026-11-04",
-      "path": [3.25, 3.5, 3.5, 3.5, 3.5],
+      "date": "2026-11-27",
+      "path": [
+        3.25,
+        3.5,
+        3.5,
+        3.5,
+        3.5
+      ],
       "term": "3.50",
-      "note": "11월·내년 2월 인상 후 연말까지 동결. 수급 여건이 장기금리 하단을 받칠 것",
+      "note": "2월 추가 인상, 최종금리 3.50% 유지. 물가 전망 경로상 3.75% 도달 가능성은 제한적",
       "src": [
         {
-          "t": "이투데이 11/4",
-          "u": "https://www.etoday.co.kr/news/view/2644015"
+          "t": "한화투자증권 금통위 리뷰 11/27 (PDF)",
+          "u": "https://stock.pstatic.net/stock-research/debenture/16/20261127_debenture_869461000.pdf"
         }
       ]
     },
@@ -59,7 +93,13 @@
       "g": "dom",
       "who": "윤여삼",
       "date": "2026-11-10",
-      "path": [3.25, 3.5, 3.5, 3.5, 3.5],
+      "path": [
+        3.25,
+        3.5,
+        3.5,
+        3.5,
+        3.5
+      ],
       "term": "3.50",
       "note": "11월 3.25%, 내년 2월 3.50% 전망 유지. 3.50%면 물가를 안정권에 넣기에 충분",
       "src": [
@@ -74,14 +114,20 @@
       "en": "Shinhan Securities",
       "g": "dom",
       "who": "김찬희",
-      "date": "2026-11-04",
-      "path": [null, 3.5, 3.5, 3.5, 3.5],
+      "date": "2026-11-27",
+      "path": [
+        3.25,
+        3.5,
+        3.5,
+        3.5,
+        3.5
+      ],
       "term": "3.50",
-      "note": "2027년 1분기 3.50% 도달 후 연말 동결. 긴축의 시작은 수출, 마무리는 근원물가가 결정",
+      "note": "최종금리 3.50% 전망 유지. 3.25%로 끝나려면 소비 부진 심화나 AI 투자 과잉 확인이 필요",
       "src": [
         {
-          "t": "이투데이 11/4",
-          "u": "https://www.etoday.co.kr/news/view/2644015"
+          "t": "신한투자증권 12월 채권 전망 11/27 (PDF)",
+          "u": "https://stock.pstatic.net/stock-research/debenture/21/20261127_debenture_295633000.pdf"
         }
       ]
     },
@@ -90,14 +136,20 @@
       "en": "iM Securities",
       "g": "dom",
       "who": "김명실",
-      "date": "2026-11-04",
-      "path": [null, 3.5, 3.5, 3.5, 3.5],
-      "term": "3.50 (3.75 가능)",
-      "note": "2027년 1분기 3.50% 도달 후 동결. 반도체 호황이 내수로 번지면 최종 3.75% 가능",
+      "date": "2026-12-02",
+      "path": [
+        3.25,
+        3.5,
+        3.5,
+        3.5,
+        3.5
+      ],
+      "term": "3.50",
+      "note": "내년 한은 최종 기준금리 3.50% 전망, 11월 저점 대비 시장금리 반등 예상",
       "src": [
         {
-          "t": "이투데이 11/4",
-          "u": "https://www.etoday.co.kr/news/view/2644015"
+          "t": "iM증권 보고서 12/2 (PDF)",
+          "u": "https://stock.pstatic.net/stock-research/debenture/61/20261202_debenture_17493000.pdf"
         }
       ]
     },
@@ -107,7 +159,13 @@
       "g": "dom",
       "who": "",
       "date": "2026-11-04",
-      "path": [null, null, 3.5, 3.5, 3.5],
+      "path": [
+        null,
+        null,
+        3.5,
+        3.5,
+        3.5
+      ],
       "term": "3.50",
       "note": "3.50% 도달 시점을 2027년 2분기로 봄",
       "src": [
@@ -122,14 +180,20 @@
       "en": "Kyobo Securities",
       "g": "dom",
       "who": "",
-      "date": "2026-11-09",
-      "path": [null, null, null, null, null],
+      "date": "2026-11-27",
+      "path": [
+        3.25,
+        3.5,
+        3.5,
+        3.5,
+        3.5
+      ],
       "term": "3.50",
-      "note": "최종 기준금리 3.50%. 인상 시점은 밝히지 않음. 금리 하락 폭은 제한적",
+      "note": "내년 1분기(2월) 추가 인상 포함 최종 기준금리 3.50% 전망 유지",
       "src": [
         {
-          "t": "EBN 11/9",
-          "u": "https://www.ebn.co.kr/news/articleView.html?idxno=1730867"
+          "t": "교보증권 금통위 리뷰 11/27 (PDF)",
+          "u": "https://stock.pstatic.net/stock-research/debenture/62/20261127_debenture_410111000.pdf"
         }
       ]
     },
@@ -139,7 +203,13 @@
       "g": "dom",
       "who": "임재균",
       "date": "2026-11-10",
-      "path": [3.25, 3.25, 3.25, 3.25, 3.25],
+      "path": [
+        3.25,
+        3.25,
+        3.25,
+        3.25,
+        3.25
+      ],
       "term": "3.25",
       "note": "11월 인상 후 동결. 근원물가가 12월 고점 뒤 둔화하고 민간소비 회복이 더딤",
       "src": [
@@ -150,15 +220,135 @@
       ]
     },
     {
+      "inst": "대신증권",
+      "en": "Daishin Securities",
+      "g": "dom",
+      "who": "",
+      "date": "2026-11-27",
+      "path": [
+        3.25,
+        3.5,
+        3.5,
+        3.5,
+        3.5
+      ],
+      "term": "3.50",
+      "note": "내년 1분기까지 인상 이어질 수 있음. 연말 기준 2026년 3.25%, 2027년 3.50%",
+      "src": [
+        {
+          "t": "대신증권 금통위 리뷰 11/27 (PDF)",
+          "u": "https://stock.pstatic.net/stock-research/debenture/15/20261127_debenture_406511000.pdf"
+        }
+      ]
+    },
+    {
+      "inst": "하나증권",
+      "en": "Hana Securities",
+      "g": "dom",
+      "who": "",
+      "date": "2026-11-27",
+      "path": [
+        3.25,
+        3.5,
+        3.5,
+        3.5,
+        3.5
+      ],
+      "term": "3.50",
+      "note": "내년 2월 추가 인상 후 동결. 3.50% 넘으면 과잉 긴축 위험",
+      "src": [
+        {
+          "t": "하나증권 금통위 리뷰 11/27 (PDF)",
+          "u": "https://stock.pstatic.net/stock-research/debenture/57/20261127_debenture_708726000.pdf"
+        }
+      ]
+    },
+    {
+      "inst": "현대차증권",
+      "en": "Hyundai Motor Securities",
+      "g": "dom",
+      "who": "",
+      "date": "2026-11-30",
+      "path": [
+        3.25,
+        3.5,
+        3.5,
+        3.5,
+        3.5
+      ],
+      "term": "3.50",
+      "note": "내년 2월 25bp 추가 인상으로 3.5% 도달 뒤 동결",
+      "src": [
+        {
+          "t": "현대차증권 금통위 리뷰 11/30 (PDF)",
+          "u": "https://stock.pstatic.net/stock-research/economy/38/20261130_economy_45014000.pdf"
+        }
+      ]
+    },
+    {
+      "inst": "유안타증권",
+      "en": "Yuanta Securities",
+      "g": "dom",
+      "who": "",
+      "date": "2026-11-30",
+      "path": [
+        3.25,
+        3.5,
+        3.5,
+        3.5,
+        3.5
+      ],
+      "term": "3.50",
+      "note": "2027년 1분기 3.50%에서 인상 종료. 3.75%는 근원물가·가계대출이 겹칠 때의 위험 경로",
+      "src": [
+        {
+          "t": "유안타증권 주간 경제 11/30 (PDF)",
+          "u": "https://stock.pstatic.net/stock-research/economy/18/20261130_economy_426975000.pdf"
+        }
+      ]
+    },
+    {
+      "inst": "NH투자증권",
+      "en": "NH Investment & Securities",
+      "g": "dom",
+      "who": "강승원",
+      "date": "2026-11-26",
+      "path": [
+        3.25,
+        null,
+        null,
+        null,
+        null
+      ],
+      "term": "3.50",
+      "note": "추가 인상으로 이번 사이클이 3.5%에서 마무리될 것이라는 전망 유지. 시점은 밝히지 않음",
+      "src": [
+        {
+          "t": "시사포커스 11/26",
+          "u": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368093"
+        }
+      ]
+    },
+    {
       "inst": "JP모건",
       "en": "J.P. Morgan",
       "g": "for",
       "who": "박석길",
-      "date": "2026-10-22",
-      "path": [3.25, 3.5, 3.75, 3.75, 3.75],
+      "date": "2026-11-23",
+      "path": [
+        3.25,
+        3.5,
+        3.75,
+        3.75,
+        3.75
+      ],
       "term": "3.75",
-      "note": "11월, 내년 1분기, 2분기 세 차례 인상해 3.75%. 11월 이후는 물가 전이·중립금리 평가에 따라 점진적으로",
+      "note": "내년 상·하반기 모두 3.75% 예상(물가 안착 확인에 시간 필요). 10/22 경로와 같음",
       "src": [
+        {
+          "t": "서울경제 11/23 (영문)",
+          "u": "https://en.sedaily.com/economy/2026/11/23/90-percent-of-experts-see-korea-rate-hike-this-month-some"
+        },
         {
           "t": "이투데이 10/22",
           "u": "https://www.etoday.co.kr/news/view/2639038"
@@ -171,7 +361,13 @@
       "g": "for",
       "who": "김진욱",
       "date": "2026-11-06",
-      "path": [3.25, 3.5, 3.5, 3.5, 3.5],
+      "path": [
+        3.25,
+        3.5,
+        3.5,
+        3.5,
+        3.5
+      ],
       "term": "3.50",
       "note": "11월·내년 2월 0.25%p씩 인상. 11월 점도표 중위값이 3.25%에서 3.50%로 오를 것. 코스피 급락으로는 경로 안 바뀜",
       "src": [
@@ -187,7 +383,13 @@
       "g": "for",
       "who": "Kathleen Oh",
       "date": "2026-10-23",
-      "path": [3.25, 3.5, null, null, null],
+      "path": [
+        3.25,
+        3.5,
+        null,
+        null,
+        null
+      ],
       "term": "3.50~3.75",
       "note": "11월 3.25%, 2027년 1분기 3.50%. 최종 3.75%(시점 미제시) 쪽에 무게, 3.25%에서 멈출 가능성도 열어 둠",
       "src": [
@@ -203,7 +405,13 @@
       "g": "for",
       "who": "Choi Ji-wook",
       "date": "2026-10-22",
-      "path": [3.25, 3.25, 3.25, 3.25, 3.25],
+      "path": [
+        3.25,
+        3.25,
+        3.25,
+        3.25,
+        3.25
+      ],
       "term": "3.25",
       "note": "11월 3.25% 후 2027년 말까지 유지. 유가·수요 측 물가가 오르면 상반기 추가 인상 가능",
       "src": [
@@ -219,7 +427,13 @@
       "g": "for",
       "who": "권효성",
       "date": "2026-10-15",
-      "path": [null, 3.5, 3.5, 3.5, 3.5],
+      "path": [
+        null,
+        3.5,
+        3.5,
+        3.5,
+        3.5
+      ],
       "term": "3.50",
       "note": "2027년 1분기까지 3.50%로 올리고 멈춤. 근원물가가 내년 1분기~4월까지 높게 유지될 수 있음",
       "src": [
@@ -240,8 +454,14 @@
       "en": "Kiwoom Securities",
       "date": "2026-11-04",
       "basis": "분기 평균",
-      "y3": {"q1": 4.0, "q4": 3.75},
-      "y10": {"q1": 4.35, "q4": 3.95},
+      "y3": {
+        "q1": 4.0,
+        "q4": 3.75
+      },
+      "y10": {
+        "q1": 4.35,
+        "q4": 3.95
+      },
       "note": "최종금리 확인 뒤 하락 본격화",
       "src": [
         {
@@ -255,8 +475,16 @@
       "en": "Shinyoung Securities",
       "date": "2026-11-04",
       "basis": "분기(기준 미표기)",
-      "y3": {"q1": 3.81, "q4": 3.6, "avg": 3.72},
-      "y10": {"q1": 4.13, "q4": 3.9, "avg": 4.03},
+      "y3": {
+        "q1": 3.81,
+        "q4": 3.6,
+        "avg": 3.72
+      },
+      "y10": {
+        "q1": 4.13,
+        "q4": 3.9,
+        "avg": 4.03
+      },
       "note": "1분기에서 4분기로 낮아지는 경로",
       "src": [
         {
@@ -270,8 +498,14 @@
       "en": "Hanwha Investment & Securities",
       "date": "2026-11-04",
       "basis": "연간 범위",
-      "y3": {"lo": 3.6, "hi": 4.1},
-      "y10": {"lo": 4.0, "hi": 4.5},
+      "y3": {
+        "lo": 3.6,
+        "hi": 4.1
+      },
+      "y10": {
+        "lo": 4.0,
+        "hi": 4.5
+      },
       "note": "박스권 장세",
       "src": [
         {
@@ -283,15 +517,19 @@
     {
       "inst": "iM증권",
       "en": "iM Securities",
-      "date": "2026-11-04",
-      "basis": "연간 범위",
-      "y3": {"lo": 3.6, "hi": 4.1},
-      "y10": {"lo": 4.0, "hi": 4.5},
-      "note": "연초 제한적 하락 → 2~3분기 재상승 → 연말 하락",
+      "date": "2026-12-07",
+      "basis": "분기(기준 미표기)",
+      "y3": {
+        "q1": 3.9
+      },
+      "y10": {
+        "q1": 4.1
+      },
+      "note": "연말 3년 3.60~3.80%, 10년 3.80~4.05% 등락. 내년 1분기 3.90%·4.10%로 반등이 기본 경로",
       "src": [
         {
-          "t": "이투데이 11/4",
-          "u": "https://www.etoday.co.kr/news/view/2644015"
+          "t": "iM증권 보고서 12/7 (PDF)",
+          "u": "https://stock.pstatic.net/stock-research/debenture/61/20261207_debenture_933587000.pdf"
         }
       ]
     },
@@ -300,8 +538,14 @@
       "en": "Shinhan Securities",
       "date": "2026-11-04",
       "basis": "연간 범위",
-      "y3": {"lo": 3.5, "hi": 4.2},
-      "y10": {"lo": 3.7, "hi": 4.5},
+      "y3": {
+        "lo": 3.5,
+        "hi": 4.2
+      },
+      "y10": {
+        "lo": 3.7,
+        "hi": 4.5
+      },
       "note": "내년 1분기까지의 금리 반등 구간을 매수 기회로",
       "src": [
         {
@@ -319,8 +563,14 @@
       "en": "Kyobo Securities",
       "date": "2026-11-09",
       "basis": "범위",
-      "y3": {"lo": 3.5, "hi": 4.0},
-      "y10": {"lo": 3.8, "hi": 4.4},
+      "y3": {
+        "lo": 3.5,
+        "hi": 4.0
+      },
+      "y10": {
+        "lo": 3.8,
+        "hi": 4.4
+      },
       "note": "하락 폭 제한적, 하반기 성장 둔화를 보며 장기채 확대",
       "src": [
         {
@@ -334,8 +584,12 @@
       "en": "Meritz Securities",
       "date": "2026-11-09",
       "basis": "적정 금리",
-      "y3": {"fair": 3.7},
-      "y10": {"fair": 4.0},
+      "y3": {
+        "fair": 3.7
+      },
+      "y10": {
+        "fair": 4.0
+      },
       "note": "금리 상승으로 가격이 밀리는 구간을 매수 기회로. 추가 하락 가능성도 열어 둠",
       "src": [
         {
@@ -349,7 +603,9 @@
       "en": "Korea Institute of Finance",
       "date": "2026-11-10",
       "basis": "연평균",
-      "y3": {"avg": 4.1},
+      "y3": {
+        "avg": 4.1
+      },
       "y10": {},
       "note": "2026년 3.7%보다 0.4%p 높음. 인상 기대는 이미 상당 부분 반영",
       "src": [
@@ -364,48 +620,252 @@
     {
       "name": "서울경제 설문",
       "en": "Seoul Economic Daily poll",
-      "date": "2026-10-19",
+      "date": "2026-11-23",
       "n": 20,
-      "text": "20명 중 18명(90%)이 11월 인상 예상. 최종금리 3.50% 13명, 3.75% 2명, 4.00%(2027 하반기) 1명. 8월 설문 때는 3.25%가 13명으로 가장 많았음",
-      "u": "https://en.sedaily.com/finance/2026/10/19/korea-seen-holding-rate-in-october-raising-it-in-november"
+      "text": "20명 중 18명이 11월 인상 예상. 다음 인상은 2월 14명(70%). 내년 하반기 최종금리 3.50% 11명, 3.75% 5명, 3.25% 4명",
+      "u": "https://en.sedaily.com/economy/2026/11/23/90-percent-of-experts-see-korea-rate-hike-this-month-some"
     },
     {
-      "name": "연합뉴스 설문",
-      "en": "Yonhap poll",
-      "date": "2026-10-18",
-      "n": 6,
-      "text": "6명 모두 10월 동결·11월 인상 예상",
-      "u": "https://www.koreatimes.co.kr/economy/20261018/analysts-forecast-bok-to-hold-benchmark-rate-unchanged-at-upcoming-meeting-poll"
+      "name": "로이터 설문(한국)",
+      "en": "Reuters poll (Korea)",
+      "date": "2026-11-23",
+      "n": 34,
+      "text": "34명 중 32명이 11월 3.25% 인상 예상. 중간값은 내년 1분기 한 번 더 올려 3.50%, 이후 연말까지 동결",
+      "u": "https://www.933thedrive.com/2026/11/23/south-koreas-central-bank-seen-raising-rates-on-thursday-once-more-next-quarter-reuters-poll/"
     },
     {
-      "name": "로이터 설문(미국)",
-      "en": "Reuters poll (US)",
-      "date": "2026-11-10",
-      "n": 101,
-      "text": "101명 전원이 12월 0.25%p 인상(4.00~4.25%) 예상. 56명은 그 수준이 정점, 45명은 두 번 이상 더 인상",
-      "u": "https://finance.yahoo.com/economy/policy/articles/fed-raise-rates-once-more-124512933.html"
+      "name": "블룸버그 설문(미국)",
+      "en": "Bloomberg survey (US)",
+      "date": "2026-12-04",
+      "n": null,
+      "text": "거의 전원이 12월 8~9일 0.25%p 인상(4.00~4.25%) 예상. 내년 3월 한 번 더 올린 뒤 연말까지 동결",
+      "u": "https://www.bloomberg.com/news/articles/2026-12-04/economists-see-fed-hiking-twice-more-over-coming-months-survey"
     }
   ],
   "dots": {
-    "text": "한국은행 점도표(금통위원이 본 6개월 뒤 기준금리): 2027년 2월 기준 중위값 3.25%. 씨티는 11월 26일 회의에서 3.50%로 오를 것으로 봄",
-    "u": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=714153"
+    "text": "한국은행 점도표(11/26, 금통위원 7명이 3개씩 낸 6개월 뒤 기준금리): 3.75% 7개, 3.50% 8개, 3.25% 6개. 중앙값 3.25%→3.50%",
+    "u": "https://news.jkn.co.kr/post/1124822"
   },
   "next_fomc": "2026-12-09",
   "fed_basis": "목표범위 상단",
   "fed": [
     {
       "inst": "뱅크오브아메리카",
-      "en": "Bank of America",
+      "en": "BofA Global Research",
       "g": "for",
       "who": "",
-      "date": "2026-10-29",
-      "path": [4.25, 4.5, 4.5, 4.5, 4.5],
-      "term": "4.50",
-      "note": "12월·내년 3월 인상 후 2027년 말까지 유지(분기마다 한 번 속도). 워시 의장이 12월을 언급하지 않은 것은 비둘기파 신호로 봄",
+      "date": "2026-12-03",
+      "path": [
+        4.25,
+        4.75,
+        4.75,
+        4.75,
+        4.75
+      ],
+      "term": "4.75",
+      "note": "내년 1월·3월 0.25%p씩 인상(4.50~4.75%)",
       "src": [
         {
-          "t": "Yahoo Finance 10/29 (영문)",
-          "u": "https://finance.yahoo.com/economy/policy/articles/bofa-shifts-fed-call-rate-122946057.html"
+          "t": "Reuters factbox 12/3 (영문)",
+          "u": "https://finance.yahoo.com/economy/policy/articles/factbox-wall-st-brokerages-expect-122155060.html"
+        }
+      ]
+    },
+    {
+      "inst": "도이치방크",
+      "en": "Deutsche Bank",
+      "g": "for",
+      "who": "",
+      "date": "2026-12-03",
+      "path": [
+        4.25,
+        4.75,
+        4.75,
+        4.75,
+        4.75
+      ],
+      "term": "4.75",
+      "note": "내년 1월·3월 인상(4.50~4.75%)",
+      "src": [
+        {
+          "t": "Reuters factbox 12/3 (영문)",
+          "u": "https://finance.yahoo.com/economy/policy/articles/factbox-wall-st-brokerages-expect-122155060.html"
+        }
+      ]
+    },
+    {
+      "inst": "JP모건",
+      "en": "J.P. Morgan",
+      "g": "for",
+      "who": "",
+      "date": "2026-12-03",
+      "path": [
+        4.25,
+        4.75,
+        4.75,
+        4.75,
+        4.75
+      ],
+      "term": "4.75",
+      "note": "내년 1월·3월 인상(4.50~4.75%)",
+      "src": [
+        {
+          "t": "Reuters factbox 12/3 (영문)",
+          "u": "https://finance.yahoo.com/economy/policy/articles/factbox-wall-st-brokerages-expect-122155060.html"
+        }
+      ]
+    },
+    {
+      "inst": "노무라",
+      "en": "Nomura",
+      "g": "for",
+      "who": "",
+      "date": "2026-12-03",
+      "path": [
+        4.25,
+        4.75,
+        4.75,
+        4.75,
+        4.75
+      ],
+      "term": "4.75",
+      "note": "내년 1월·3월 인상(4.50~4.75%)",
+      "src": [
+        {
+          "t": "Reuters factbox 12/3 (영문)",
+          "u": "https://finance.yahoo.com/economy/policy/articles/factbox-wall-st-brokerages-expect-122155060.html"
+        }
+      ]
+    },
+    {
+      "inst": "바클레이즈",
+      "en": "Barclays",
+      "g": "for",
+      "who": "",
+      "date": "2026-12-03",
+      "path": [
+        4.25,
+        4.5,
+        4.5,
+        4.5,
+        4.5
+      ],
+      "term": "4.50",
+      "note": "내년 1월 한 번 인상(4.25~4.50%)",
+      "src": [
+        {
+          "t": "Reuters factbox 12/3 (영문)",
+          "u": "https://finance.yahoo.com/economy/policy/articles/factbox-wall-st-brokerages-expect-122155060.html"
+        }
+      ]
+    },
+    {
+      "inst": "UBS 리서치",
+      "en": "UBS Global Research",
+      "g": "for",
+      "who": "",
+      "date": "2026-12-03",
+      "path": [
+        4.25,
+        4.5,
+        4.5,
+        4.5,
+        4.5
+      ],
+      "term": "4.50",
+      "note": "내년 1월 한 번 인상(4.25~4.50%)",
+      "src": [
+        {
+          "t": "Reuters factbox 12/3 (영문)",
+          "u": "https://finance.yahoo.com/economy/policy/articles/factbox-wall-st-brokerages-expect-122155060.html"
+        }
+      ]
+    },
+    {
+      "inst": "모건스탠리",
+      "en": "Morgan Stanley",
+      "g": "for",
+      "who": "",
+      "date": "2026-12-03",
+      "path": [
+        4.25,
+        4.5,
+        4.5,
+        4.5,
+        4.5
+      ],
+      "term": "4.50",
+      "note": "내년 3월 한 번 인상(4.25~4.50%)",
+      "src": [
+        {
+          "t": "Reuters factbox 12/3 (영문)",
+          "u": "https://finance.yahoo.com/economy/policy/articles/factbox-wall-st-brokerages-expect-122155060.html"
+        }
+      ]
+    },
+    {
+      "inst": "UBS 자산관리",
+      "en": "UBS Global Wealth Management",
+      "g": "for",
+      "who": "",
+      "date": "2026-12-03",
+      "path": [
+        4.25,
+        4.5,
+        4.5,
+        4.5,
+        4.5
+      ],
+      "term": "4.50",
+      "note": "내년 3월 한 번 인상(4.25~4.50%)",
+      "src": [
+        {
+          "t": "Reuters factbox 12/3 (영문)",
+          "u": "https://finance.yahoo.com/economy/policy/articles/factbox-wall-st-brokerages-expect-122155060.html"
+        }
+      ]
+    },
+    {
+      "inst": "맥쿼리",
+      "en": "Macquarie",
+      "g": "for",
+      "who": "",
+      "date": "2026-12-03",
+      "path": [
+        4.25,
+        4.5,
+        4.5,
+        4.5,
+        4.5
+      ],
+      "term": "4.50",
+      "note": "내년 3월 한 번 인상(4.25~4.50%)",
+      "src": [
+        {
+          "t": "Reuters factbox 12/3 (영문)",
+          "u": "https://finance.yahoo.com/economy/policy/articles/factbox-wall-st-brokerages-expect-122155060.html"
+        }
+      ]
+    },
+    {
+      "inst": "소시에테제네랄",
+      "en": "Societe Generale",
+      "g": "for",
+      "who": "",
+      "date": "2026-12-03",
+      "path": [
+        4.25,
+        null,
+        null,
+        null,
+        4.5
+      ],
+      "term": "4.50",
+      "note": "내년 한 번 인상(4.25~4.50%), 시점 밝히지 않음",
+      "src": [
+        {
+          "t": "Reuters factbox 12/3 (영문)",
+          "u": "https://finance.yahoo.com/economy/policy/articles/factbox-wall-st-brokerages-expect-122155060.html"
         }
       ]
     },
@@ -414,18 +874,42 @@
       "en": "Goldman Sachs",
       "g": "for",
       "who": "",
-      "date": "2026-10-26",
-      "path": [4.25, 4.25, null, null, null],
-      "term": "4.25",
-      "note": "12월 인상, 내년 3월 인상은 기본 시나리오 아님(관세·에너지·AI발 물가 압력 완화), 이후 인하 예상. 골드만삭스자산운용(11/10)도 12월 인상이 기본, 3월은 지표에 달림",
+      "date": "2026-12-03",
+      "path": [
+        4.25,
+        4.5,
+        4.5,
+        4.5,
+        4.25
+      ],
+      "term": "4.50",
+      "note": "내년 3월 인상, 11월 인하(4.00~4.25%)",
       "src": [
         {
-          "t": "인베스팅닷컴 10/26",
-          "u": "https://kr.investing.com/news/stock-market-news/article-93CH-2140828"
-        },
+          "t": "Reuters factbox 12/3 (영문)",
+          "u": "https://finance.yahoo.com/economy/policy/articles/factbox-wall-st-brokerages-expect-122155060.html"
+        }
+      ]
+    },
+    {
+      "inst": "HSBC",
+      "en": "HSBC",
+      "g": "for",
+      "who": "",
+      "date": "2026-12-03",
+      "path": [
+        4.25,
+        4.25,
+        4.25,
+        4.25,
+        4.25
+      ],
+      "term": "4.25",
+      "note": "내년 변동 없음(4.00~4.25%)",
+      "src": [
         {
-          "t": "글로벌이코노믹 11/11",
-          "u": "https://www.g-enews.com/article/Global-Biz/2026/11/2026111023464869669a1f309431_1"
+          "t": "Reuters factbox 12/3 (영문)",
+          "u": "https://finance.yahoo.com/economy/policy/articles/factbox-wall-st-brokerages-expect-122155060.html"
         }
       ]
     },
@@ -433,15 +917,65 @@
       "inst": "웰스파고",
       "en": "Wells Fargo",
       "g": "for",
-      "who": "Tom Porcelli",
-      "date": "2026-11-10",
-      "path": [4.25, null, null, null, null],
+      "who": "",
+      "date": "2026-12-03",
+      "path": [
+        4.25,
+        4.25,
+        4.25,
+        4.25,
+        4.25
+      ],
       "term": "4.25",
-      "note": "12월에 한 번 더 올리고 끝",
+      "note": "내년 변동 없음(4.00~4.25%)",
       "src": [
         {
-          "t": "로이터(Yahoo) 11/10 (영문)",
-          "u": "https://finance.yahoo.com/economy/policy/articles/fed-raise-rates-once-more-124512933.html"
+          "t": "Reuters factbox 12/3 (영문)",
+          "u": "https://finance.yahoo.com/economy/policy/articles/factbox-wall-st-brokerages-expect-122155060.html"
+        }
+      ]
+    },
+    {
+      "inst": "스탠다드차타드",
+      "en": "Standard Chartered",
+      "g": "for",
+      "who": "",
+      "date": "2026-12-03",
+      "path": [
+        4.25,
+        4.25,
+        4.25,
+        4.25,
+        4.25
+      ],
+      "term": "4.25",
+      "note": "내년 변동 없음(4.00~4.25%)",
+      "src": [
+        {
+          "t": "Reuters factbox 12/3 (영문)",
+          "u": "https://finance.yahoo.com/economy/policy/articles/factbox-wall-st-brokerages-expect-122155060.html"
+        }
+      ]
+    },
+    {
+      "inst": "씨티",
+      "en": "Citigroup",
+      "g": "for",
+      "who": "",
+      "date": "2026-12-03",
+      "path": [
+        4.25,
+        4.5,
+        4.25,
+        4.0,
+        3.75
+      ],
+      "term": "4.50",
+      "note": "내년 1월 인상 후 6·9·11월 인하(3.50~3.75%)",
+      "src": [
+        {
+          "t": "Reuters factbox 12/3 (영문)",
+          "u": "https://finance.yahoo.com/economy/policy/articles/factbox-wall-st-brokerages-expect-122155060.html"
         }
       ]
     },
@@ -451,7 +985,13 @@
       "g": "for",
       "who": "",
       "date": "2026-10-21",
-      "path": [null, null, null, null, null],
+      "path": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
       "term": "4.50",
       "note": "이번 사이클에 0.25%p씩 두 번 더(총 0.5%p) 인상. 시점은 밝히지 않음",
       "src": [
@@ -467,7 +1007,13 @@
       "g": "off",
       "who": "",
       "date": "2026-09-16",
-      "path": [4.25, null, null, null, 4.25],
+      "path": [
+        4.25,
+        null,
+        null,
+        null,
+        4.25
+      ],
       "term": "–",
       "note": "위원 전망 중앙값 2026년 말·2027년 말 4.1%(목표범위 4.00~4.25%), 2028년 3.9%. 연말 값만 냄. 12월 9일 새 점도표",
       "src": [
@@ -486,7 +1032,13 @@
       "g": "f",
       "date": "2026-11-13",
       "basis": "분기말",
-      "q": {"4Q26": 4.9, "1Q27": 5.0, "2Q27": 4.9, "3Q27": 4.8, "4Q27": 4.8},
+      "q": {
+        "4Q26": 4.9,
+        "1Q27": 5.0,
+        "2Q27": 4.9,
+        "3Q27": 4.8,
+        "4Q27": 4.8
+      },
       "note": "2년물 4.50→4.50",
       "src": [
         {
@@ -501,7 +1053,13 @@
       "g": "f",
       "date": "2026-11-13",
       "basis": "분기(기준 미표기)",
-      "q": {"4Q26": 4.95, "1Q27": 4.9, "2Q27": 4.85, "3Q27": 4.9, "4Q27": 4.95},
+      "q": {
+        "4Q26": 4.95,
+        "1Q27": 4.9,
+        "2Q27": 4.85,
+        "3Q27": 4.9,
+        "4Q27": 4.95
+      },
       "note": "",
       "src": [
         {
@@ -516,7 +1074,12 @@
       "g": "f",
       "date": "2026-11-13",
       "basis": "분기(기준 미표기)",
-      "q": {"1Q27": 5.2, "2Q27": 5.2, "3Q27": 5.2, "4Q27": 5.2},
+      "q": {
+        "1Q27": 5.2,
+        "2Q27": 5.2,
+        "3Q27": 5.2,
+        "4Q27": 5.2
+      },
       "note": "2027년부터만(4Q26 열 없음)",
       "src": [
         {
@@ -531,7 +1094,13 @@
       "g": "f",
       "date": "2026-11-10",
       "basis": "분기말",
-      "q": {"4Q26": 5.25, "1Q27": 5.25, "2Q27": 5.0, "3Q27": 4.75, "4Q27": 4.75},
+      "q": {
+        "4Q26": 5.25,
+        "1Q27": 5.25,
+        "2Q27": 5.0,
+        "3Q27": 4.75,
+        "4Q27": 4.75
+      },
       "note": "2년물 4.65→4.00",
       "src": [
         {
@@ -546,7 +1115,11 @@
       "g": "f",
       "date": "2026-11-10",
       "basis": "분기말",
-      "q": {"4Q26": 5.0, "2Q27": 4.9, "4Q27": 4.85},
+      "q": {
+        "4Q26": 5.0,
+        "2Q27": 4.9,
+        "4Q27": 4.85
+      },
       "note": "반기 간격(12·6·12월)만",
       "src": [
         {
@@ -561,7 +1134,12 @@
       "g": "f",
       "date": "2026-11-06",
       "basis": "분기(기준 미표기)",
-      "q": {"4Q26": 5.2, "1Q27": 5.3, "2Q27": 5.4, "3Q27": 5.4},
+      "q": {
+        "4Q26": 5.2,
+        "1Q27": 5.3,
+        "2Q27": 5.4,
+        "3Q27": 5.4
+      },
       "note": "3Q27까지",
       "src": [
         {
@@ -576,7 +1154,13 @@
       "g": "f",
       "date": "2026-10-13",
       "basis": "분기(기준 미표기)",
-      "q": {"4Q26": 5.2, "1Q27": 5.0, "2Q27": 4.85, "3Q27": 4.75, "4Q27": 4.65},
+      "q": {
+        "4Q26": 5.2,
+        "1Q27": 5.0,
+        "2Q27": 4.85,
+        "3Q27": 4.75,
+        "4Q27": 4.65
+      },
       "note": "10/13 발표로 다른 기관보다 오래됨",
       "src": [
         {
@@ -591,7 +1175,13 @@
       "g": "d",
       "date": "2026-11-16",
       "basis": "분기(기준 미표기)",
-      "q": {"4Q26": 5.1, "1Q27": 5.05, "2Q27": 4.95, "3Q27": 4.8, "4Q27": 4.7},
+      "q": {
+        "4Q26": 5.1,
+        "1Q27": 5.05,
+        "2Q27": 4.95,
+        "3Q27": 4.8,
+        "4Q27": 4.7
+      },
       "note": "2년물 4.75→4.45",
       "src": [
         {
@@ -606,7 +1196,13 @@
       "g": "d",
       "date": "2026-11-12",
       "basis": "분기 평균",
-      "q": {"4Q26": 5.0, "1Q27": 4.9, "2Q27": 4.5, "3Q27": 4.7, "4Q27": 4.5},
+      "q": {
+        "4Q26": 5.0,
+        "1Q27": 4.9,
+        "2Q27": 4.5,
+        "3Q27": 4.7,
+        "4Q27": 4.5
+      },
       "note": "더 늦은 해외채권 전망 사용(11/11 채권 전망 표는 5.00·4.70·4.40·4.60·4.50)",
       "src": [
         {
@@ -625,7 +1221,13 @@
       "g": "d",
       "date": "2026-11-10",
       "basis": "분기 평균",
-      "q": {"4Q26": 4.95, "1Q27": 5.0, "2Q27": 5.0, "3Q27": 4.9, "4Q27": 4.8},
+      "q": {
+        "4Q26": 4.95,
+        "1Q27": 5.0,
+        "2Q27": 5.0,
+        "3Q27": 4.9,
+        "4Q27": 4.8
+      },
       "note": "분기 범위도 제시(4Q27 4.55~4.95)",
       "src": [
         {
@@ -640,7 +1242,13 @@
       "g": "d",
       "date": "2026-10-26",
       "basis": "분기 평균",
-      "q": {"4Q26": 5.15, "1Q27": 5.05, "2Q27": 4.95, "3Q27": 4.85, "4Q27": 4.75},
+      "q": {
+        "4Q26": 5.15,
+        "1Q27": 5.05,
+        "2Q27": 4.95,
+        "3Q27": 4.85,
+        "4Q27": 4.75
+      },
       "note": "2년물 4.75→4.45",
       "src": [
         {
@@ -655,7 +1263,12 @@
       "g": "d",
       "date": "2026-10-26",
       "basis": "분기(기준 미표기)",
-      "q": {"1Q27": 5.3, "2Q27": 5.25, "3Q27": 5.13, "4Q27": 5.0},
+      "q": {
+        "1Q27": 5.3,
+        "2Q27": 5.25,
+        "3Q27": 5.13,
+        "4Q27": 5.0
+      },
       "note": "표의 4Q26 칸(4.50)이 본문('미국 10년 5%가 실질적 하단')과 맞지 않아 비움",
       "src": [
         {
@@ -670,7 +1283,13 @@
       "survey": true,
       "date": "2026-11-16",
       "basis": "분기 평균",
-      "q": {"4Q26": 5.0, "1Q27": 4.95, "2Q27": 4.9, "3Q27": 4.86, "4Q27": 4.78},
+      "q": {
+        "4Q26": 5.0,
+        "1Q27": 4.95,
+        "2Q27": 4.9,
+        "3Q27": 4.86,
+        "4Q27": 4.78
+      },
       "note": "29명 중간값. 연준이 분기마다 민간 예측기관에 묻는 공개 설문",
       "src": [
         {
@@ -707,7 +1326,11 @@
       "survey": true,
       "date": "2026-10-14",
       "basis": "평균 전망",
-      "q": {"4Q26": 5.1, "2Q27": 4.96, "4Q27": 4.78},
+      "q": {
+        "4Q26": 5.1,
+        "2Q27": 4.96,
+        "4Q27": 4.78
+      },
       "note": "7월 설문(4.4%·4.3%·4.26%)보다 크게 높아짐. 성장 견조·물가 재상승·재정 우려",
       "src": [
         {
@@ -738,7 +1361,10 @@
       "en": "Meritz Securities",
       "date": "2026-11-09",
       "basis": "반기(상·하반기)",
-      "q": {"2Q27": 4.8, "4Q27": 4.3},
+      "q": {
+        "2Q27": 4.8,
+        "4Q27": 4.3
+      },
       "note": "5.3% 부근까지 과하게 오른 뒤 상반기 4.8%, 하반기 4.3%까지 내려갈 여지",
       "src": [
         {
@@ -752,7 +1378,10 @@
       "en": "Northern Trust",
       "date": "2026-10-14",
       "basis": "2028년까지 수준",
-      "q": {"2Q27": 5.2, "4Q27": 5.2},
+      "q": {
+        "2Q27": 5.2,
+        "4Q27": 5.2
+      },
       "note": "2028년까지 5.2% 안팎, 2029년 5%. 연방 부채와 AI 투자 자금 수요가 금리를 밀어 올림",
       "src": [
         {
@@ -778,5 +1407,6 @@
         }
       ]
     }
-  ]
+  ],
+  "fed_note": "로이터 집계(12/3)의 2027년 인상·인하 횟수와 최종 범위로 분기말 상단을 계산. 모두 12월 9일 0.25%p 인상(4.00~4.25%)을 전제"
 }
