@@ -1,8 +1,8 @@
 {
- "news_updated": "2026-12-09T16:06+09:00",
- "news_count": 98,
- "rates_updated": "2026-12-09T16:06+09:00",
- "rates_last_date": "20261208",
+ "news_updated": "2026-12-09T17:00+09:00",
+ "news_count": 99,
+ "rates_updated": "2026-12-09T17:00+09:00",
+ "rates_last_date": "20261209",
  "series": {
   "base": "기준금리",
   "call": "콜금리(1일)",
