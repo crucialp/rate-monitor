@@ -646,6 +646,13 @@
     "u": "https://news.jkn.co.kr/post/1124822"
   },
   "next_fomc": "2027-01-27",
+  "fed_now": {
+    "date": "2026-12-10",
+    "lo": 4.0,
+    "hi": 4.25,
+    "note": "12/9 FOMC 0.25%p 인상, 12/10 발효. FRED 반영 전까지 fetch_us.py 가 이 값으로 채움",
+    "u": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  },
   "fed_basis": "목표범위 상단",
   "fed": [
     {
